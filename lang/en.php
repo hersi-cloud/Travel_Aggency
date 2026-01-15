@@ -1,0 +1,26 @@
+<?php
+$lang = [
+    'welcome' => 'Welcome to Travel Agency',
+    'hero_desc' => 'Your journey starts here. Find cheap and comfortable flights to destinations around the world.',
+    'view_flights' => 'View Flights',
+    'search_placeholder_from' => 'From where?',
+    'search_placeholder_to' => 'To where?',
+    'search_btn' => 'Search Flights',
+    'latest_flights' => 'Latest Flights',
+    'search_results' => 'Search Results',
+    'book_ticket' => 'Book Ticket',
+    'no_flights' => 'No flights listed at the moment.',
+    'no_results' => 'No flights found matching your search. Try different cities.',
+    'view_all' => 'View All Flights',
+    'home' => 'Home',
+    'flights' => 'Flights',
+    'about' => 'About Us',
+    'contact' => 'Contact',
+    'login' => 'Login',
+    'logout' => 'Logout',
+    'dashboard' => 'Dashboard',
+    'admin_panel' => 'Admin Panel',
+    'profile' => 'Profile',
+    'current_lang_label' => 'Soomaali',
+    'switch_lang_code' => 'so'
+];

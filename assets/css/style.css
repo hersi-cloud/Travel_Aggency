@@ -1,0 +1,874 @@
+/* 
+Sharaxaad: Faylkan CSS-ka ah waa mid casri ah oo qurux badan (Premium Version).
+Waxaan ku darnay Gradients iyo Icons waaweyn.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+@import url('print.css');
+
+:root {
+    --primary-color: #0f4c75;
+    --secondary-color: #3282b8;
+    --accent-color: #bbe1fa;
+    --highlight-color: #ff7e67;
+    --background-color: #f4f7f6;
+    --text-color: #333;
+    --white: #ffffff;
+    --card-shadow: 0 10px 30px rgba(0,0,0,0.08); /* Softer shadow */
+    --transition: all 0.4s ease;
+    
+    /* Gradients */
+    --grad-blue: linear-gradient(135deg, #3282b8 0%, #0f4c75 100%);
+    --grad-green: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+    --grad-orange: linear-gradient(135deg, #f39c12 0%, #d35400 100%);
+    --grad-red: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Make sure container expands to fill space */
+.container {
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 20px;
+    width: 100%;
+}
+
+/* Footer Styling */
+footer {
+    background: #0f4c75;
+    color: white;
+    padding: 3rem 0;
+    text-align: center;
+    margin-top: auto; /* Push to bottom */
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+}
+
+footer p {
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+footer .social-icons {
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer .social-icons i {
+    cursor: pointer;
+    transition: var(--transition);
+    opacity: 0.8;
+}
+
+footer .social-icons i:hover {
+    opacity: 1;
+    transform: translateY(-3px);
+    color: var(--highlight-color);
+}
+nav {
+    background: var(--white);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    position: fixed; /* Changed from sticky to fixed */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Add padding to body to prevent content from hiding behind fixed nav */
+body {
+    padding-top: 80px;
+}
+
+nav .logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    background: var(--grad-blue);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: var(--transition);
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+.nav-btn {
+    padding: 10px 25px;
+    border-radius: 50px;
+    color: white !important;
+    background: var(--grad-blue);
+    box-shadow: 0 5px 15px rgba(15, 76, 117, 0.3);
+}
+
+/* Dashboard Sidebar Layout */
+.dashboard-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 40px auto;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.sidebar {
+    flex: 0 0 250px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: var(--card-shadow);
+    height: fit-content;
+    position: sticky;
+    top: 100px; /* Adjust based on nav height */
+}
+
+.sidebar-menu {
+    list-style: none;
+}
+
+.sidebar-menu li {
+    margin-bottom: 15px;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 20px;
+    color: #555;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.sidebar-menu a:hover, .sidebar-menu a.active {
+    background: var(--grad-blue);
+    color: white;
+    box-shadow: 0 5px 15px rgba(15, 76, 117, 0.2);
+}
+
+.dashboard-content {
+    flex: 1;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 20px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+/* Card Grid */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* Stat Cards (New Feature) */
+.stat-card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    transition: var(--transition);
+    border: none;
+}
+
+.stat-card.blue { background: var(--grad-blue); color: white; }
+.stat-card.green { background: var(--grad-green); color: white; }
+.stat-card.orange { background: var(--grad-orange); color: white; }
+
+.stat-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.stat-content h3 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: rgba(255,255,255, 0.8);
+    margin-bottom: 10px;
+}
+
+.stat-content span {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: white;
+}
+
+.stat-icon {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    font-size: 5rem;
+    opacity: 0.2;
+    transform: rotate(-15deg);
+}
+
+/* Regular Card */
+.card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: var(--card-shadow);
+}
+
+/* Tables (Refined) */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+}
+
+table th {
+    background-color: #f8f9fa;
+    color: #666;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    padding: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+table td {
+    padding: 15px;
+    border-bottom: 1px solid #f1f1f1;
+    color: #444;
+    vertical-align: middle;
+}
+
+table tr:hover td {
+    background-color: #fafbfc;
+}
+
+/* Status Badges */
+.badge {
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.badge.confirmed { background: #e3fcef; color: #27ae60; }
+.badge.pending { background: #fff3e0; color: #e67e22; }
+.badge.cancelled { background: #ffebee; color: #c0392b; }
+
+/* Buttons */
+.btn {
+    padding: 10px 25px;
+    border-radius: 50px;
+    background: var(--grad-blue);
+    color: white;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: var(--transition);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn-danger {
+    background: var(--grad-red);
+}
+
+.btn-secondary {
+    background: #e1e7ec;
+    color: #444;
+}
+
+.btn-secondary:hover {
+    background: #d1d9e0;
+}
+
+/* Form Groups */
+.form-group input, .form-group textarea {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.form-group input:focus {
+    background: white;
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 10px rgba(50, 130, 184, 0.1);
+}
+
+/* =========================================
+   Payment Page Styling (Premium Redesign)
+   ========================================= */
+
+.payment-wrapper {
+    max-width: 1100px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 30px;
+}
+
+.payment-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    height: fit-content;
+}
+
+.order-summary-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8fafd 100%);
+    position: sticky;
+    top: 20px;
+}
+
+.summary-header {
+    border-bottom: 2px solid #edf2f7;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    color: #4a5568;
+}
+
+.summary-total {
+    border-top: 2px dashed #cbd5e0;
+    margin-top: 20px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--primary-color);
+}
+
+/* Payment Method Options */
+.method-option {
+    border: 2px solid #edf2f7;
+    border-radius: 15px;
+    padding: 20px;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.method-option::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 0;
+    background: var(--grad-blue);
+    opacity: 0.05;
+    transition: width 0.3s ease;
+}
+
+.method-option:hover {
+    border-color: var(--secondary-color);
+    transform: translateX(5px);
+}
+
+.method-option:hover::before {
+    width: 100%;
+}
+
+.method-option.active {
+    border-color: var(--primary-color);
+    background: rgba(15, 76, 117, 0.03);
+    box-shadow: 0 5px 15px rgba(15, 76, 117, 0.1);
+}
+
+.method-option i {
+    font-size: 1.8rem;
+    color: var(--secondary-color);
+    transition: var(--transition);
+}
+
+.method-option.active i {
+    color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+/* Payment Forms */
+.payment-form {
+    display: none;
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 1px solid #eee;
+    animation: slideDown 0.5s ease;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.payment-form.active {
+    display: block;
+}
+
+.card-input-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .payment-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   Admin Form Styling (Premium Polish)
+   ========================================= */
+
+.admin-form-container {
+    max-width: 900px; /* Widened for large fonts */
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 30px;
+    box-shadow: 0 20px 60px rgba(15, 76, 117, 0.08);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* ... (rest of CSS remains similar until media query) ... */
+
+/* Input Icon Wrapper Styles (Re-added) */
+.input-icon-wrapper {
+    position: relative;
+}
+
+.input-icon-wrapper input {
+    width: 100%;
+    padding: 20px;
+    padding-left: 60px;
+    background: #f8fafd;
+    border: 3px solid #e1e7ec;
+    border-radius: 15px;
+    font-size: 1.25rem;
+    color: #000;
+    transition: all 0.3s ease;
+    font-weight: 700;
+}
+
+.input-icon-wrapper input:focus {
+    background: #ffffff;
+    border-color: var(--secondary-color);
+    box-shadow: 0 10px 20px rgba(50, 130, 184, 0.08);
+    outline: none;
+    transform: translateY(-2px);
+}
+
+.input-icon-wrapper i {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a0aec0;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.input-icon-wrapper input:focus + i {
+    color: var(--primary-color);
+}
+
+/* =========================================
+   Boarding Pass Styling (Premium)
+   ========================================= */
+
+.boarding-pass-container {
+    max-width: 850px;
+    margin: 40px auto;
+    font-family: 'Poppins', sans-serif;
+}
+
+.boarding-pass {
+    display: flex;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+}
+
+/* Main Section */
+.pass-main {
+    flex: 2;
+    padding: 30px;
+    border-right: 2px dashed #ddd; /* Perforation line */
+    position: relative;
+}
+
+.pass-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.airline-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.pass-class {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.flight-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.city-code {
+    font-size: 3rem;
+    font-weight: 900;
+    color: #2d3748;
+    line-height: 1;
+}
+
+.city-name {
+    font-size: 1rem;
+    color: #718096;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.flight-icon {
+    font-size: 2rem;
+    color: var(--secondary-color);
+    transform: rotate(45deg);
+}
+
+.pass-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.detail-item label {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #a0aec0;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.detail-item span {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+/* Stub Section (Right Side) */
+.pass-stub {
+    flex: 0.8;
+    padding: 30px;
+    background: #fcfcfc;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.stub-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   Seat Map Styling
+   ========================================= */
+.seat-map-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.plane-fuselage {
+    background: #fff;
+    border: 2px solid #ddd;
+    border-radius: 50px 50px 20px 20px;
+    padding: 50px 20px 30px 20px;
+    width: 320px;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    margin: 0 auto;
+}
+
+.cockpit-window {
+    height: 60px;
+    width: 80%;
+    background: linear-gradient(to bottom, #e0f7fa, #b2ebf2);
+    margin: -30px auto 30px;
+    border-radius: 40% 40% 0 0;
+    border-bottom: 2px solid #ddd;
+    position: absolute;
+    top: 20px;
+    left: 10%;
+}
+
+.seat-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.seat-group {
+    display: flex;
+    gap: 8px;
+}
+
+.seat {
+    width: 40px;
+    height: 45px;
+    background: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-radius: 8px 8px 12px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #495057;
+    transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+}
+
+.seat:hover:not(.occupied) {
+    background: #e3f2fd;
+    border-color: #90caf9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.seat.selected {
+    background: #28a745;
+    color: white;
+    border-color: #28a745;
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.4);
+    transform: scale(1.05);
+}
+
+.seat.business {
+    background: linear-gradient(135deg, #ffd700, #fdb931);
+    border-color: #dab600;
+    color: #4a3b00;
+    font-weight: 700;
+}
+
+.seat.business:hover:not(.occupied) {
+    background: linear-gradient(135deg, #ffe066, #ffcd38);
+    box-shadow: 0 4px 15px rgba(253, 185, 49, 0.4);
+}
+
+.seat.occupied {
+    background: #e9ecef;
+    color: #adb5bd;
+    cursor: not-allowed;
+    border-color: #dee2e6;
+}
+
+.seat.occupied::after {
+    content: '×';
+    font-size: 1.2rem;
+    position: absolute;
+    color: #adb5bd;
+}
+
+.aisle {
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    color: #adb5bd;
+    font-weight: 500;
+}
+
+.seat-legend {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.legend-box {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.legend-box.available { background: #f8f9fa; border-color: #ced4da; }
+.legend-box.business { background: linear-gradient(135deg, #ffd700, #fdb931); border-color: #dab600; }
+.legend-box.selected { background: #28a745; border-color: #28a745; }
+.legend-box.occupied { background: #e9ecef; border-color: #dee2e6; text-align: center; line-height: 22px; color: #adb5bd; }
+
+/* Semi-circles for ticket punch out look */
+.pass-main::after,
+.pass-stub::before {
+    content: '';
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: var(--grey);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.pass-main::after {
+    right: -15px;
+    box-shadow: inset 3px 0 5px rgba(0,0,0,0.05);
+}
+
+.pass-stub::before {
+    left: -15px;
+    background: var(--grey);
+    box-shadow: inset -3px 0 5px rgba(0,0,0,0.05);
+}
+
+@media (max-width: 768px) {
+    .boarding-pass {
+        flex-direction: column;
+    }
+    .pass-main {
+        border-right: none;
+        border-bottom: 2px dashed #ddd;
+    }
+    .pass-main::after, .pass-stub::before {
+        display: none;
+    }
+}
+
+
+@media (max-width: 768px) { /* Breakpoint increased to 768px */
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .admin-form-container {
+        padding: 30px;
+        margin: 20px 15px; /* Added side margins for mobile */
+    }
+
+    .form-actions {
+        grid-template-columns: 1fr;
+    }
+    
+    .input-icon-wrapper input, 
+    .form-group input {
+        padding: 16px; /* Slightly reduced padding for mobile */
+        padding-left: 50px;
+        font-size: 1.1rem; /* Slightly smaller font for mobile fits better */
+    }
+}

@@ -1,0 +1,26 @@
+<?php
+$lang = [
+    'welcome' => 'Ku Soo Dhawoow Travel Agency',
+    'hero_desc' => 'Safarkaagu halkan ayuu ka bilaabmaa. Hel duulimaadyo raqiis ah oo raaxo leh oo tagaya meelo kala duwan oo caalamka ah.',
+    'view_flights' => 'Eeg Duulimaadyada',
+    'search_placeholder_from' => 'Xagee ka baxaysaa?',
+    'search_placeholder_to' => 'Xagee u socotaa?',
+    'search_btn' => 'Raadi Duulimaad',
+    'latest_flights' => 'Duulimaadyadii Ugu Dambeeyay',
+    'search_results' => 'Natiijooyinka Raadinta',
+    'book_ticket' => 'Gooso Tigidh',
+    'no_flights' => 'Ma jiraan duulimaadyo hadda la hayo.',
+    'no_results' => 'Lama helin duulimaadyo u dhigma raadintaada. Isku day magaalooyin kale.',
+    'view_all' => 'Eeg Dhamaan Duulimaadyada',
+    'home' => 'Hoyga',
+    'flights' => 'Duulimaadyada',
+    'about' => 'Nagu Saabsan',
+    'contact' => 'Xiriir',
+    'login' => 'Gal',
+    'logout' => 'Ka Bax',
+    'dashboard' => 'Dashboard',
+    'admin_panel' => 'Admin Panel',
+    'profile' => 'Profile',
+    'current_lang_label' => 'English',
+    'switch_lang_code' => 'en'
+];

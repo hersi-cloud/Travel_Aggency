@@ -1,0 +1,72 @@
+
+/* =========================================
+   Print Styling (Crucial for PDF/Boarding Pass)
+   ========================================= */
+
+@media print {
+    /* Hide specific non-print elements */
+    .no-print, 
+    .no-print *,
+    nav, 
+    footer, 
+    .sidebar, 
+    .btn, 
+    .action-buttons,
+    button {
+        display: none !important;
+    }
+
+    /* Reset body styles for print */
+    body {
+        background-color: white !important;
+        padding-top: 0 !important;
+        color: black !important;
+        display: block !important;
+        height: auto !important;
+    }
+
+    /* Container adjustments */
+    .container {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Boarding Pass specific print styles */
+    .boarding-pass-container {
+        margin: 0 !important;
+        width: 100% !important;
+        max-width: none !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        height: 100vh; /* Force full height to center */
+    }
+
+    .boarding-pass {
+        box-shadow: none !important;
+        border: 2px solid #000 !important; /* Visible border for clarity */
+        transform: scale(1);
+        width: 100%;
+        max-width: 800px; /* Limit width on paper */
+    }
+
+    /* Ensure background colors/images print */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    /* Remove Browser Defaults (Header/Footer) */
+    @page {
+        margin: 0; /* Remove default page margins */
+        size: auto; /* Allow auto size */
+    }
+    
+    /* Hide URL/Page number hints (trick) */
+    @page {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+}
